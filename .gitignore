@@ -1,0 +1,29 @@
+# Build output
+build/
+dist/
+out/
+
+# Object files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
